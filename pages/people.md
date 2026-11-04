@@ -31,6 +31,11 @@ permalink: /group-members/
       <p>Ph.D. student in Computer Science, 2026–present.<br><a href="https://scholar.google.com/citations?user=_uIW9QMAAAAJ&amp;hl=en" rel="noreferrer">Google Scholar</a>&nbsp;&nbsp;<a href="https://ygzdvr.github.io/" rel="noreferrer">Homepage</a></p>
     </article>
     <article class="person-card">
+      <img src="{{ '/assets/images/members/aansari.JPG' | relative_url }}" alt="Portrait of Ali Ansari." width="1387" height="1367">
+      <h3>Ali Ansari</h3>
+      <p>Ph.D. student in Computer Science, 2026–present. Co-advised with Arman Cohan (Yale).<br><a href="https://scholar.google.com/citations?user=WYxYPXUAAAAJ&amp;hl=en" rel="noreferrer">Google Scholar</a></p>
+    </article>
+    <article class="person-card">
       <img src="{{ '/assets/images/members/mateo-cardenes-wuttig.jpg' | relative_url }}" alt="Portrait of Mateo Cárdenes Wuttig." width="5600" height="4000">
       <h3>Mateo Cárdenes Wuttig</h3>
       <p>Ph.D. student in Applied Physics, 2025–present. Co-advised with Joseph Tindall (Flatiron Institute).<br><a href="https://scholar.google.com/citations?user=gTaxN_EAAAAJ" rel="noreferrer">Google Scholar</a></p>
