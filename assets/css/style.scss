@@ -200,9 +200,17 @@ p {
 }
 
 .hero__affiliation {
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.25rem;
   color: var(--muted);
   font-size: 1.15rem;
+}
+
+.hero__tagline {
+  margin-bottom: 1.25rem;
+  color: var(--accent);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .hero__intro,
