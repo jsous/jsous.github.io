@@ -33,12 +33,12 @@ permalink: /group-members/
     <article class="person-card">
       <img src="{{ '/assets/images/members/aansari.JPG' | relative_url }}" alt="Portrait of Ali Ansari." width="1387" height="1367">
       <h3>Ali Ansari</h3>
-      <p>Ph.D. student in Computer Science, 2026–present. Co-advised with Arman Cohan (Computer Science).<br><a href="https://scholar.google.com/citations?user=WYxYPXUAAAAJ&amp;hl=en" rel="noreferrer">Google Scholar</a></p>
+      <p>Ph.D. student in Computer Science, 2025–present. Co-advised with Arman Cohan (Computer Science, Yale).<br><a href="https://scholar.google.com/citations?user=WYxYPXUAAAAJ&amp;hl=en" rel="noreferrer">Google Scholar</a></p>
     </article>
     <article class="person-card">
       <img src="{{ '/assets/images/members/mateo-cardenes-wuttig.jpg' | relative_url }}" alt="Portrait of Mateo Cárdenes Wuttig." width="1120" height="800">
       <h3>Mateo Cárdenes Wuttig</h3>
-      <p>Ph.D. student in Applied Physics, 2025–present. Co-advised with Joseph Tindall (Flatiron Institute).<br><a href="https://scholar.google.com/citations?user=gTaxN_EAAAAJ" rel="noreferrer">Google Scholar</a></p>
+      <p>Ph.D. student in Applied Physics, 2025–present. Co-advised with Joseph Tindall (Center for Computational Quantum Physics, Flatiron Institute).<br><a href="https://scholar.google.com/citations?user=gTaxN_EAAAAJ" rel="noreferrer">Google Scholar</a></p>
     </article>
     <article class="person-card">
       <img src="{{ '/assets/images/members/hsun.jpeg' | relative_url }}" alt="Portrait of Haoran Sun." width="800" height="800">
