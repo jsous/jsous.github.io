@@ -9,6 +9,29 @@
 #           optional `label:` shown above the embed (e.g. "Talk at Cohere")
 #   show:   optional, set to false to hide an item without deleting it
 
+- date: 2026-12-09
+  text: |
+    Andy Liu, Jeffrey Wei, and Brady Exoo present the group's four papers at NeurIPS 2026 in Sydney.
+
+    - [Assign and add: A mechanistic study of compositional arithmetic](https://arxiv.org/abs/2605.31497) (Brady Exoo, with Alberto Bietti)
+    - [Extrapolation across phase transitions with polynomial and kernel regression: Error bounds and power-law scaling](https://arxiv.org/abs/2611.38278) (Jeffrey Wei, with Manolis Zampetakis)
+    - [Memory Inception: Latent-space KV cache manipulation for steering LLMs](https://arxiv.org/abs/2605.06225) (Andy Liu, with Michael Zhang, Ilana Greenberg, Adam Alnasser, and Lucas Baker)
+    - [Asymmetric scaling laws from sparse features](https://arxiv.org/abs/2605.23591) (with Michael Winer)
+  tweets:
+    - url: https://x.com/SousTheHood/status/2130679440979988665
+      label: Poster schedule
+    - url: https://x.com/SousTheHood/status/2130373227591430451
+      label: Asymmetric scaling laws
+
+- date: 2026-12-04
+  text: >-
+    New paper: [Scaling laws for end-to-end LeVJEPA pretraining: Compute- and data-efficient representation learning](https://arxiv.org/abs/2612.06223)
+    ([project page](https://jepa-scaling.github.io)). We scale LeVJEPA to 1B parameters on 170,000 hours of video
+    and find scaling laws that differ from those of next-token prediction. The compute-optimal amount of data grows
+    as the square root of model size, whereas Chinchilla scales it linearly. The paper was #1 trending on
+    [alphaXiv](https://www.alphaxiv.org/abs/2612.06223) for several days and is #1 for December as of December 9.
+  tweet: https://x.com/SousTheHood/status/2128877929941659745
+
 - date: 2026-10-20
   text: >-
     Interview in *New Scientist*:
@@ -30,6 +53,7 @@
     [Semigroup-JEPA: Latent dynamics consistency for zero-shot physics generalization](https://arxiv.org/abs/2609.10464).
   tweets:
     - url: https://x.com/ZeyiAndyLiu/status/2098122488920080520
+      label: Paper thread
     - url: https://x.com/ZeyiAndyLiu/status/2109056705095143887
       label: Talk at Cohere by Andy Liu
 
